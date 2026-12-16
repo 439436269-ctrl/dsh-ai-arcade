@@ -1,6 +1,6 @@
 {
   "name": "dsh-ai-arcade",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "AI 街机厅：在 DSH 界面里玩游戏，模型负责「想」、本地引擎负责「动」——含双脑贪吃蛇与中国象棋。",
   "type": "module",
   "license": "MIT",
@@ -40,7 +40,7 @@
   },
   "peerDependencies": {
     "@deepseek-ai/cordis": "^4.0.1",
-    "@deepseek-ai/dsh-llm": "^0.2.0-rc.2 || ^0.2.1-rc.1 || ^0.2.2-rc.1"
+    "@deepseek-ai/dsh-llm": "^0.2.0-rc.2 || ^0.2.1-rc.1 || ^0.2.2-rc.1 || ^0.3.0-rc.2"
   },
   "dsh": {
     "bundle": {
@@ -56,7 +56,8 @@
       "dshReleases": {
         "0.2.0-rc.2": "compatible",
         "0.2.1-rc.2": "compatible",
-        "0.2.2-rc.1": "compatible"
+        "0.2.2-rc.1": "compatible",
+        "0.3.0-rc.2": "compatible"
       }
     }
   },
